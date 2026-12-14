@@ -1,7 +1,11 @@
 Revision history for SQL-Ledger, starting with version 3.0.0
 
-Not Released
-  - 
+4.2.3 2026-12-14
+  - documents on hold have limited allowed actions
+  - documents on hold are highlighted in reports
+  - invoices on hold appear in separate column in aging reports
+  - samples for custom reports updated
+  - translations updated
 
 4.2.2 2026-11-17
   - XMP metadata for generated PDF/A documents added
