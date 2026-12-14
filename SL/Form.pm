@@ -150,7 +150,7 @@ sub new ($type, $userspath = '') {
 
   $self->{charset} = 'UTF-8';
 
-  $self->{version}    = '4.2.3';
+  $self->{version}    = '4.2.4_01';
   $self->{dbversion}  = '4.1.0';
   $self->{cssversion} = '409';
 
