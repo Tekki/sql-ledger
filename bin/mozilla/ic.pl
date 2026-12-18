@@ -3445,7 +3445,7 @@ sub resource_planning {
       my $onholdlabel = '';
       if ($ref->{onhold}) {
         $onholdclass = ' class="critical"';
-        $onholdlabel = ' &#8856;';
+        $onholdlabel = "\x{2298}";
       }
       
       $column_data{$number}

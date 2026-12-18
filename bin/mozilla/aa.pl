@@ -2289,7 +2289,7 @@ sub transactions {
     lastname       => $locale->text('Lastname'),
     mobile         => $locale->text('Mobile'),
     name           => $name,
-    onhold         => '&#8856;',
+    onhold         => "\x{2298}",
     occupation     => $locale->text('Occupation'),
     ordnumber      => $locale->text('Order'),
     paymentaccount => $locale->text('Payment Account'),
@@ -2413,7 +2413,7 @@ sub transactions {
     my $onholdlabel = '';
     if ($ref->{onhold}) {
       $onholdclass = ' class="critical"';
-      $onholdlabel = ' &#8856;';
+      $onholdlabel = "\x{2298}";
     }
 
     if ($form->{l_curr}) {

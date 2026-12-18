@@ -2246,7 +2246,7 @@ sub transactions {
   $column_header{ordnumber} = qq|<th><a class=listheading href=$href&sort=ordnumber>|.$locale->text('Order').qq|</a></th>|;
   $column_header{ponumber} = qq|<th><a class=listheading href=$href&sort=ponumber>|.$locale->text('PO Number').qq|</a></th>|;
   $column_header{quonumber} = qq|<th><a class=listheading href=$href&sort=quonumber>$quotation</a></th>|;
-  $column_header{onhold} = qq|<th><a class=listheading  href=$href&sort=onhold title="|.$locale->text('On Hold').qq|">&#8856;</a></th>|;
+  $column_header{onhold} = qq|<th><a class=listheading  href=$href&sort=onhold title="|.$locale->text('On Hold').qq|">\x{2298}</a></th>|;
   $column_header{name} = qq|<th><a class=listheading href=$href&sort=name>$name</a></th>|;
   $column_header{"$form->{vc}number"} = qq|<th><a class=listheading href=$href&sort=$form->{vc}number>$vcnumber</a></th>|;
   $column_header{netamount} = qq|<th class=listheading>|.$locale->text('Amount').qq|</th>|;
@@ -2337,8 +2337,8 @@ sub transactions {
     my $onholdclass    = '';
     my $onholdlabel    = '';
     if ($ref->{onhold}) {
-      $onholdclass    = ' class="critical"';
-      $onholdlabel    = ' &#8856;';
+      $onholdclass = ' class="critical"';
+      $onholdlabel = "\x{2298}";
     }
 
     if ($form->{l_curr}) {

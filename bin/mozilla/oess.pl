@@ -25,6 +25,7 @@ sub transactions_spreadsheet {
       memo           => 'text',
       name           => 'link',
       notes          => 'text',
+      onhold         => 'bool',
       open           => 'bool',
       ordnumber      => 'link',
       ponumber       => 'text',

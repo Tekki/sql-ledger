@@ -2538,7 +2538,7 @@ sub aging {
     my $onholdlabel = '';
     if ($ref->{onhold}) {
       $onholdclass = ' class="critical"';
-      $onholdlabel = ' &#8856;';
+      $onholdlabel = "\x{2298}";
     }
 
     $k++;
@@ -2945,7 +2945,7 @@ sub reminder {
     my $onholdlabel = '';
     if ($ref->{onhold}) {
       $onholdclass = ' class="critical"';
-      $onholdlabel = ' &#8856;';
+      $onholdlabel = "\x{2298}";
     }
 
     $column_data{vc} = qq|<td><a class="vc-l" href=ct.pl?path=$form->{path}&login=$form->{login}&action=edit&id=$ref->{vc_id}&db=$form->{vc}&callback=$callback>$ref->{name}</a></td>

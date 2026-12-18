@@ -42,6 +42,7 @@ sub transactions_spreadsheet {
       name           => 'link',
       notes          => 'text',
       occupation     => 'text',
+      onhold         => 'bool',
       ordnumber      => 'text',
       paid           => 'nonzero_decimal',
       paymentaccount => 'text',
