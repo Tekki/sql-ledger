@@ -15,8 +15,8 @@ during [upgrades](upgrade.md#upgrade).
 
 The repository is located at two places:
 - on GitHub at [Tekki/sql-ledger](https://github.com/Tekki/sql-ledger)
-- on SourceHut as mirror at
-  [~tekki/sql-ledger](https://git.sr.ht/~tekki/sql-ledger)
+- on Codeberg as mirror at
+  [tekki/sql-ledger](https://codeberg.org/tekki/sql-ledger)
 
 It is structured as follows:
 

@@ -8,7 +8,8 @@ introduced to
 
 ## Prerequisites
 
-Check the WSL version. You need at least Version 3.
+Check the version of the Windows Subsystem for Linux. You need at
+least Version 3.
 
 ```powershell
 wsl --version
@@ -24,7 +25,9 @@ wslc --version
 
 ## Build the SQL-Ledger image
 
-Open PowerShell in the base folder of the downloaded SQL-Ledger code.
+Download the code of the
+[latest release](https://github.com/Tekki/sql-ledger/releases/latest),
+extract it and open PowerShell in the base folder.
 
 ```powershell
 cd docker

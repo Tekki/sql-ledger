@@ -60,12 +60,11 @@ restricted to core developers and are currently undocumented.
 
 ## Contributing
 
-If you encounter an error or have a feature idea, first of all open either an
-issue on our [GitHub repository](https://github.com/Tekki/sql-ledger/issues) or
-send an e-mail to the
-[sql-ledger-discuss](https://lists.sr.ht/~tekki/sql-ledger-discuss) mailing list
-on SourceHut. Then we can discuss it further. Contributors are expected to be
-human beings and identifiable as such.
+If you encounter an error or have a feature idea, first of all open
+an issue on our
+[GitHub repository](https://github.com/Tekki/sql-ledger/issues).
+Then we can discuss it further. Contributors are expected to be human
+beings and identifiable as such.
 
 For improvements to translations refer to [Updating and Creating
 Translations](translations.md#updating-and-creating-translations).

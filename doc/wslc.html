@@ -91,7 +91,8 @@ href="installation.html">Installation</a> ▶ WSL Container</p>
 href="https://learn.microsoft.com/en-us/windows/wsl/wsl-container">WSL
 containers</a>.</p>
 <h2 id="prerequisites">Prerequisites</h2>
-<p>Check the WSL version. You need at least Version 3.</p>
+<p>Check the version of the Windows Subsystem for Linux. You need at
+least Version 3.</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>wsl <span class="op">--</span>version</span></code></pre></div>
 <p>If you are on a lower version, update WSL.</p>
@@ -100,8 +101,9 @@ class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb2-
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>wsl <span class="op">--</span>version</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>wslc <span class="op">--</span>version</span></code></pre></div>
 <h2 id="build-the-sql-ledger-image">Build the SQL-Ledger image</h2>
-<p>Open PowerShell in the base folder of the downloaded SQL-Ledger
-code.</p>
+<p>Download the code of the <a
+href="https://github.com/Tekki/sql-ledger/releases/latest">latest
+release</a>, extract it and open PowerShell in the base folder.</p>
 <div class="sourceCode" id="cb3"><pre
 class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> docker</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>wslc image build <span class="op">-</span>t sql<span class="op">-</span>ledger<span class="op">-</span>test<span class="op">:</span>0<span class="op">.</span><span class="fu">25</span> <span class="op">.</span></span></code></pre></div>
