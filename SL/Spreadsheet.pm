@@ -379,6 +379,7 @@ sub header_row ($self, $header, %params) {
     for my $column ($self->{column_index}->@*) {
       ($data{$column}) = $header->{$column} =~ /.*>([^<]+)</;
       $data{$column} =~ s/&nbsp;/ /g;
+      $data{$column} =~ s/&#(\d+);/chr($1)/eg;
     }
   }
   else {
